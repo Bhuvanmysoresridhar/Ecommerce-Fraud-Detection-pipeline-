@@ -1,0 +1,10 @@
+FROM apache/spark:3.5.0
+
+USER root
+
+WORKDIR /workspace
+
+COPY spark_jobs /workspace/spark_jobs
+COPY dataset /workspace/dataset
+
+RUN chmod -R a+rX /workspace
